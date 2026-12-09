@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {"id":"starter-help","capability":"schedule-pdf","plan":"starter","release":"2.4.0","enabled":true,"excerpt":"Starter can schedule a PDF delivery in 2.4.0."},
+    {"id":"team-help","capability":"schedule-pdf","plan":"team","release":"2.4.0","enabled":true,"excerpt":"Team can schedule a PDF delivery in 2.4.0."},
+    {"id":"team-older","capability":"schedule-pdf","plan":"team","release":"2.3.0","enabled":false,"excerpt":"In 2.3.0, Team cannot schedule PDF delivery."},
+    {"id":"starter-release","capability":"schedule-pdf","plan":"starter","release":"2.4.0","enabled":false,"excerpt":"Starter scheduling is not available in 2.4.0."}
+  ],
+  "claims": [
+    {"id":"team-correct","capability":"schedule-pdf","plan":"team","release":"2.4.0","enabled":true,"cites":["team-help"]},
+    {"id":"starter-unsupported-citation","capability":"schedule-pdf","plan":"starter","release":"2.4.0","enabled":true,"cites":["team-older"]},
+    {"id":"starter-unresolved-conflict","capability":"schedule-pdf","plan":"starter","release":"2.4.0","enabled":true,"cites":["starter-help","starter-release"]}
+  ]
+}
